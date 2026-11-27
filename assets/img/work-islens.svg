@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061224"/>
+      <stop offset="100%" stop-color="#0f33ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g1)"/>
+  <circle cx="200" cy="200" r="145" fill="none" stroke="#00e5ff" stroke-width="3" stroke-dasharray="10 6" opacity="0.65"/>
+  <circle cx="200" cy="200" r="110" fill="rgba(0,229,255,0.08)" stroke="#00e5ff" stroke-width="2"/>
+  <text x="200" y="185" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="42" font-weight="900">ISLens</text>
+  <text x="200" y="222" text-anchor="middle" fill="#00e5ff" font-family="monospace" font-size="16" font-weight="700">TFLite · MediaPipe · Play Store</text>
+</svg>

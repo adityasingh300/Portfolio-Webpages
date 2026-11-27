@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17153b"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g5)"/>
+  <circle cx="200" cy="200" r="132" fill="none" stroke="#fb923c" stroke-width="4"/>
+  <text x="200" y="190" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="32" font-weight="900">JobPilotAI</text>
+  <text x="200" y="224" text-anchor="middle" fill="#fed7aa" font-family="monospace" font-size="14" font-weight="700">Java 21 · JavaFX · Gemini AI</text>
+</svg>

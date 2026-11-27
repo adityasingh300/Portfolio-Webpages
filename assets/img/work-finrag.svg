@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0f26"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g2)"/>
+  <polygon points="200,65 320,135 320,265 200,335 80,265 80,135" fill="rgba(15,51,255,0.22)" stroke="#5eead4" stroke-width="3"/>
+  <text x="200" y="190" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="900">FinRAG</text>
+  <text x="200" y="226" text-anchor="middle" fill="#5eead4" font-family="monospace" font-size="15" font-weight="700">Multi-Agent RAG · React</text>
+</svg>

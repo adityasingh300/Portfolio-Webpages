@@ -1,0 +1,10 @@
+{
+  "name": "aditya-kumar-3d-portfolio",
+  "version": "1.0.0",
+  "description": "Aditya Kumar interactive 3D perspective portfolio webpage (source repository only, unpublished)",
+  "scripts": {
+    "test": "node --test tests/portfolio.test.js"
+  },
+  "author": "Aditya Kumar <singh.adityakumar8318@gmail.com>",
+  "license": "MIT"
+}

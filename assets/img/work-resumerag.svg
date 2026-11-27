@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#g4)"/>
+  <rect x="85" y="100" width="230" height="200" rx="22" fill="rgba(255,255,255,0.07)" stroke="#2dd4bf" stroke-width="3"/>
+  <text x="200" y="190" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="30" font-weight="900">ResumeRAG</text>
+  <text x="200" y="224" text-anchor="middle" fill="#99f6e4" font-family="monospace" font-size="14" font-weight="700">RAG Fusion · RRF · Streamlit</text>
+</svg>

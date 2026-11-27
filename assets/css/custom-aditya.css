@@ -1,0 +1,107 @@
+/* Custom refinements for Aditya Kumar 3D Portfolio */
+
+.slider--item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.about--options > a {
+  background-color: #121830;
+}
+
+.aditya-form-feedback {
+  margin-top: 14px;
+  min-height: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #5eead4;
+  text-align: center;
+}
+
+.aditya-form-feedback.is-error {
+  color: #fb7185;
+}
+
+.aditya-modal[hidden] {
+  display: none;
+}
+
+.aditya-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(6, 10, 22, 0.82);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.aditya-modal--card {
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  background: #11152b;
+  border: 2px solid #0f33ff;
+  padding: 28px 30px;
+  color: #ffffff;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+}
+
+.aditya-modal--close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+  font-size: 14px;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.aditya-modal--eyebrow {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #5eead4;
+  margin-bottom: 6px;
+}
+
+.aditya-modal--card h3 {
+  margin: 0 0 14px;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.aditya-modal--body ul {
+  margin: 0;
+  padding-left: 18px;
+  line-height: 1.7;
+  font-size: 14px;
+  color: #e2e8f0;
+}
+
+.aditya-modal--body li + li {
+  margin-top: 8px;
+}
+
+.aditya-modal--tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.aditya-modal--tags span {
+  padding: 5px 10px;
+  border: 1px solid rgba(94, 234, 212, 0.45);
+  background: rgba(15, 51, 255, 0.25);
+  font-size: 12px;
+  font-weight: 700;
+}
