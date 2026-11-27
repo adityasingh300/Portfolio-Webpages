@@ -34,7 +34,7 @@ test('All local assets referenced in index.html exist cleanly on disk', () => {
 
 test('Selected Works slider displays 6 real projects and Credential modal covers all 3 sections', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-  const slides = html.match(/class="slider--item/g) || [];
+  const slides = html.match(/<li class="slider--item(?:\s|")/g) || [];
   assert.equal(slides.length, 6);
 
   const js = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'functions.js'), 'utf8');
