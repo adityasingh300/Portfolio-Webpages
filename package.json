@@ -1,7 +1,7 @@
 {
   "name": "aditya-kumar-3d-portfolio",
-  "version": "1.0.0",
-  "description": "Aditya Kumar interactive 3D perspective portfolio webpage (source repository only, unpublished)",
+  "version": "1.1.0",
+  "description": "Aditya Kumar interactive 3D perspective portfolio webpage (2026 B.Tech AI & Data Science Graduate)",
   "scripts": {
     "test": "node --test tests/portfolio.test.js"
   },

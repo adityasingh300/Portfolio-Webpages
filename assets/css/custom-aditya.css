@@ -43,7 +43,9 @@
 .aditya-modal--card {
   position: relative;
   width: 100%;
-  max-width: 560px;
+  max-width: 620px;
+  max-height: 85vh;
+  overflow-y: auto;
   background: #11152b;
   border: 2px solid #0f33ff;
   padding: 28px 30px;
@@ -85,6 +87,11 @@
   line-height: 1.7;
   font-size: 14px;
   color: #e2e8f0;
+}
+
+.aditya-modal--body a {
+  color: #5eead4;
+  text-decoration: underline;
 }
 
 .aditya-modal--body li + li {

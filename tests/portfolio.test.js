@@ -12,9 +12,14 @@ test('Portfolio HTML is customized with Aditya Kumar details and contains zero t
 
   assert.ok(html.includes('Aditya Kumar'));
   assert.ok(html.includes('singh.adityakumar8318@gmail.com'));
+  assert.ok(html.includes('+91-8318384419'));
   assert.ok(html.includes('https://github.com/adityasingh300'));
   assert.ok(html.includes('https://www.linkedin.com/in/aditya-kumar6/'));
   assert.ok(html.includes('https://play.google.com/store/apps/details?id=com.islvision.islens'));
+  assert.ok(html.includes('https://loan-default-risk-predictions.streamlit.app/'));
+  assert.ok(html.includes('https://transactional-fraud-detection-analysis.streamlit.app/'));
+  assert.ok(html.includes('https://manzaholidays.netlify.app/'));
+  assert.ok(html.includes('BasketHunt'));
 
   for (const forbidden of ['Lorem ipsum', 'Bucky Maler', 'ouremail@gmail.com', 'Pawia 5', 'Farhan Khalid']) {
     assert.equal(html.includes(forbidden), false, `Found leftover placeholder: ${forbidden}`);
@@ -24,7 +29,7 @@ test('Portfolio HTML is customized with Aditya Kumar details and contains zero t
 test('All local assets referenced in index.html exist cleanly on disk', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const refs = [...html.matchAll(/(?:href|src)="(assets\/[^"]+)"/g)].map((m) => m[1]);
-  assert.ok(refs.length >= 10);
+  assert.ok(refs.length >= 13);
 
   for (const rel of refs) {
     const cleanRel = rel.replace(/&amp;/g, '&');
@@ -32,14 +37,16 @@ test('All local assets referenced in index.html exist cleanly on disk', () => {
   }
 });
 
-test('Selected Works slider displays 6 real projects and Credential modal covers all 3 sections', () => {
+test('Selected Works slider displays 9 real projects and Credential modal covers updated sections', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const slides = html.match(/<li class="slider--item(?:\s|")/g) || [];
-  assert.equal(slides.length, 6);
+  assert.equal(slides.length, 9);
 
   const js = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'functions.js'), 'utf8');
   assert.ok(js.includes('education:'));
   assert.ok(js.includes('certifications:'));
   assert.ok(js.includes('stack:'));
+  assert.ok(js.includes('CGPA: 7.0'));
+  assert.ok(js.includes('BH10320095266'));
   assert.ok(js.includes('setupHireForm'));
 });

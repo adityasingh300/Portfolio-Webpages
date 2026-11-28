@@ -222,30 +222,33 @@ $(document).ready(function () {
 
   var CREDENTIALS = {
     education: {
-      title: 'Education & Academic Path',
+      title: 'Education & Industry Experience',
       html: '<ul>' +
-        '<li><strong>B.Tech — Artificial Intelligence (AI) &amp; Data Science</strong><br>Galgotias College of Engineering &amp; Technology (AKTU), Greater Noida · <em>2023 – 2026 (70%)</em></li>' +
+        '<li><strong>B.Tech — Artificial Intelligence (AI) &amp; Data Science</strong><br>Galgotias College of Engineering &amp; Technology (AKTU), Greater Noida · <em>2023 – 2026 (CGPA: 7.0)</em></li>' +
         '<li><strong>Diploma in Mechanical Engineering (Production)</strong><br>Ambition Institute of Technology, Varanasi · <em>2017 – 2020 (73.35%)</em></li>' +
-        '<li><strong>CBSE Class X</strong><br>D.L.W. Inter College, Varanasi · <em>2017 (7.2 CGPA)</em></li>' +
-        '<li><strong>Summer Internship — Banaras Locomotive Works (BLW)</strong><br>Studied enterprise IT systems, ERP inventory/production workflows &amp; machine operational logs (Jul–Aug 2025).</li>' +
+        '<li><strong>CBSE Class X</strong><br>D.L.W. Inter College, Varanasi · <em>2017 (CGPA: 7.2)</em></li>' +
+        '<li><strong>IT Intern — BasketHunt Private Limited</strong> <em>(Aug 2026 – Oct 2026 · LoR Ref: BH10320095266)</em><br>Contributed to full-stack company software applications and operational workflows, earning a formal Letter of Recommendation.</li>' +
+        '<li><strong>Data Analytics &amp; Software Systems Intern — Banaras Locomotive Works (BLW), Indian Railways</strong> <em>(Jul 2025 – Aug 2025)</em><br>Built an inter-departmental RBAC web portal, analyzed KPIs in Google Data Studio, performed EDA on locomotive datasets &amp; configured MITRAC CC software.</li>' +
         '</ul>'
     },
     certifications: {
-      title: 'Certifications & Simulations',
+      title: '16 Verified Credentials & Simulations',
       html: '<ul>' +
-        '<li><strong>AI Skills Passport</strong> — EY &amp; Microsoft <em>(Mar 2026)</em></li>' +
-        '<li><strong>Software Engineering Job Simulation</strong> — Commonwealth Bank via Forage <em>(Mar 2026)</em></li>' +
-        '<li><strong>GenAI Powered Data Analytics Job Simulation</strong> — TATA via Forage <em>(Oct 2025)</em></li>' +
-        '<li><strong>Data Analytics Job Simulation</strong> — Deloitte via Forage <em>(Aug–Oct 2025)</em></li>' +
+        '<li><strong>Microsoft Learn (3x):</strong> <a href="https://learn.microsoft.com/en-in/users/adityakumar-8885/achievements/print/7d7kuxqz" target="_blank" rel="noopener noreferrer">Power BI Report UX</a> · <a href="https://learn.microsoft.com/en-in/users/adityakumar-8885/achievements/print/h2h7tpl8" target="_blank" rel="noopener noreferrer">Perform Analytics in Power BI</a> (Nov 2026) · <a href="https://learn.microsoft.com/en-in/users/adityakumar-8885/achievements/print/8vph8yhw" target="_blank" rel="noopener noreferrer">SQL Database Objects</a> (Jul 2026)</li>' +
+        '<li><strong>AI Skills Passport</strong> — EY &amp; Microsoft <em>(2026)</em></li>' +
+        '<li><strong>BasketHunt Pvt. Ltd.</strong> — Formal Letter of Recommendation <em>(Ref: BH10320095266)</em></li>' +
+        '<li><strong>Walmart Global Tech</strong> — Adv. Software Engineering Simulation via Forage <em>(Jul 2026)</em></li>' +
+        '<li><strong>Wells Fargo &amp; Commonwealth Bank</strong> — Data Modeling &amp; SWE Simulations via Forage <em>(2026)</em></li>' +
+        '<li><strong>TATA, Deloitte, EY &amp; Mastercard</strong> — GenAI Data Analytics, Tech Risk &amp; Cybersecurity Simulations (11 Forage credentials)</li>' +
         '</ul>'
     },
     stack: {
       title: 'Core Technical Stack',
       html: '<div class="aditya-modal--tags">' +
-        '<span>Python</span><span>Java 21</span><span>JavaScript / TS</span><span>Dart</span><span>SQL</span>' +
-        '<span>LLMs &amp; RAG</span><span>PyTorch</span><span>TensorFlow Lite</span><span>MediaPipe</span>' +
-        '<span>React / Next.js</span><span>Node.js</span><span>FastAPI / Starlette</span><span>Django</span>' +
-        '<span>Spring Boot</span><span>Apache Kafka</span><span>Android SDK</span><span>Flutter</span><span>Docker</span>' +
+        '<span>Python</span><span>Java 21</span><span>TypeScript / JS</span><span>Dart</span><span>SQL</span><span>PHP 8</span>' +
+        '<span>LangGraph &amp; RAG</span><span>PyTorch</span><span>TensorFlow Lite</span><span>MediaPipe</span><span>Scikit-learn</span>' +
+        '<span>React 19 / Next.js 15</span><span>Node.js / Express</span><span>Spring Boot 3</span><span>Apache Kafka</span><span>FastAPI / Starlette</span><span>Laravel</span>' +
+        '<span>Android SDK</span><span>Flutter</span><span>Power BI (DAX)</span><span>Streamlit</span><span>SQLite / MySQL</span><span>MongoDB</span><span>Firebase</span><span>Docker</span><span>Playwright</span><span>Git</span>' +
         '</div>'
     }
   };

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="gcr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#081426"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#gcr)"/>
+  <rect x="64" y="80" width="272" height="240" rx="18" fill="rgba(56,189,248,0.08)" stroke="#38bdf8" stroke-width="2.5"/>
+  <polyline points="96,255 152,210 205,228 262,155 308,132" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="262" cy="155" r="6" fill="#38bdf8"/>
+  <circle cx="308" cy="132" r="6" fill="#5eead4"/>
+  <text x="200" y="128" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="33" font-weight="900">CreditRisk AI</text>
+  <text x="200" y="290" text-anchor="middle" fill="#5eead4" font-family="monospace" font-size="14" font-weight="700">SQLite · Scikit-Learn · Live App</text>
+</svg>
