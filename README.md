@@ -41,7 +41,7 @@ An interactive **3D-perspective portfolio webpage** built for **Aditya Kumar** �
 | Section | Highlights |
 |---------|-----------|
 | **1. Home (`intro`)** | Personalized hero banner, **Hire Me** CTA, and 3 quick-jump capability pillars: **ISLens · Google Play**, **GenAI, RAG & ML Apps**, and **BasketHunt & BLW Internships**. |
-| **2. Selected Works (`work`)** | Interactive 3D perspective carousel showcasing **9 flagship projects** with custom SVG artwork and direct links to live deployments & repositories. |
+| **2. Selected Works (`work`)** | Interactive 3D perspective carousel showcasing **10 flagship projects** with custom SVG artwork and direct links to live deployments & repositories. |
 | **3. About (`about` + Modal)** | Interactive Credential Modal displaying **Education & Experience** (B.Tech CGPA 7.0, BasketHunt LoR `BH10320095266`, BLW Indian Railways), **16 Verified Credentials** (3× Microsoft Learn, EY & Microsoft, 11 Forage sims), and **27 Core Tech Tags**. |
 | **4. Contact (`contact`)** | Direct links to Greater Noida / Varanasi contact info (`+91-8318384419`), Email, Live Portfolio, LinkedIn, GitHub, and ISLens on Google Play. |
 | **5. Hire Me (`hire`)** | Multi-select collaboration scope builder (`GenAI & RAG`, `Full-Stack Web`, `Android / Flutter`, `ML & Vision`, `Microservices`, `Data & APIs`) with client-side validation and zero-reload `mailto:` draft generation. |
@@ -49,7 +49,7 @@ An interactive **3D-perspective portfolio webpage** built for **Aditya Kumar** �
 
 ---
 
-## 🚀 Selected Works Showcase (9 Featured Projects)
+## 🚀 Selected Works Showcase (10 Featured Projects)
 
 | # | Project | Stack | Destination |
 |---|---------|-------|-------------|
@@ -57,11 +57,12 @@ An interactive **3D-perspective portfolio webpage** built for **Aditya Kumar** �
 | 2 | **Financial RAG System** | `Python` · `Starlette` · `React 19` · `SQLite` | [GitHub Repo](https://github.com/adityasingh300/financial-rag-system) |
 | 3 | **CreditRisk AI** | `Python` · `SQLite` · `Scikit-Learn` · `Streamlit` | [Live Streamlit App](https://loan-default-risk-predictions.streamlit.app/) |
 | 4 | **Transactional Fraud Detection BI** | `Python` · `SQLite` · `Power BI` · `Streamlit` | [Live Streamlit App](https://transactional-fraud-detection-analysis.streamlit.app/) |
-| 5 | **Monza Holidays** | `React 19` · `Node.js` · `MongoDB` · `Gemini AI` | [Live Web App](https://manzaholidays.netlify.app/) |
-| 6 | **ConvoSphere + ConvoBot AI** | `Java 17` · `Firebase` · `Node.js` · `SSE` | [GitHub Repo](https://github.com/adityasingh300/Convo-Sphere) |
-| 7 | **Resume Screening RAG Pipeline** | `Python` · `RAG Fusion` · `RRF` · `FAISS` | [GitHub Repo](https://github.com/adityasingh300/Resume-Screening-RAG-Pipeline) |
-| 8 | **JobPilotAI Copilot** | `Java 21` · `JavaFX` · `SQLite` · `Playwright` | [GitHub Repo](https://github.com/adityasingh300/JobPilotAI) |
-| 9 | **Airline Booking Microservices** | `Java 21` · `Spring Boot 3` · `Kafka` · `Docker` | [GitHub Repo](https://github.com/adityasingh300/Airline_Booking_Reservation_System) |
+| 5 | **Customer Segmentation & CLV** | `Python` · `K-Means` · `BG/NBD` · `Power BI` · `Streamlit` | [Live Streamlit App](https://customer-segmentation-lifetime-value.streamlit.app/) |
+| 6 | **Monza Holidays** | `React 19` · `Node.js` · `MongoDB` · `Gemini AI` | [Live Web App](https://manzaholidays.netlify.app/) |
+| 7 | **ConvoSphere + ConvoBot AI** | `Java 17` · `Firebase` · `Node.js` · `SSE` | [GitHub Repo](https://github.com/adityasingh300/Convo-Sphere) |
+| 8 | **Resume Screening RAG Pipeline** | `Python` · `RAG Fusion` · `RRF` · `FAISS` | [GitHub Repo](https://github.com/adityasingh300/Resume-Screening-RAG-Pipeline) |
+| 9 | **JobPilotAI Copilot** | `Java 21` · `JavaFX` · `SQLite` · `Playwright` | [GitHub Repo](https://github.com/adityasingh300/JobPilotAI) |
+| 10 | **Airline Booking Microservices** | `Java 21` · `Spring Boot 3` · `Kafka` · `Docker` | [GitHub Repo](https://github.com/adityasingh300/Airline_Booking_Reservation_System) |
 
 ---
 

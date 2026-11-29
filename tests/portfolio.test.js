@@ -18,6 +18,7 @@ test('Portfolio HTML is customized with Aditya Kumar details and contains zero t
   assert.ok(html.includes('https://play.google.com/store/apps/details?id=com.islvision.islens'));
   assert.ok(html.includes('https://loan-default-risk-predictions.streamlit.app/'));
   assert.ok(html.includes('https://transactional-fraud-detection-analysis.streamlit.app/'));
+  assert.ok(html.includes('https://customer-segmentation-lifetime-value.streamlit.app/'));
   assert.ok(html.includes('https://manzaholidays.netlify.app/'));
   assert.ok(html.includes('BasketHunt'));
 
@@ -37,10 +38,10 @@ test('All local assets referenced in index.html exist cleanly on disk', () => {
   }
 });
 
-test('Selected Works slider displays 9 real projects and Credential modal covers updated sections', () => {
+test('Selected Works slider displays 10 real projects and Credential modal covers updated sections', () => {
   const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const slides = html.match(/<li class="slider--item(?:\s|")/g) || [];
-  assert.equal(slides.length, 9);
+  assert.equal(slides.length, 10);
 
   const js = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'functions.js'), 'utf8');
   assert.ok(js.includes('education:'));
